@@ -15,15 +15,12 @@ dist
 dist-ssr
 
 # Environment files
-.env
-.env.local
 .env.*.local
 
 # Local config
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -36,3 +33,4 @@ Thumbs.db
 
 # TypeScript cache
 *.tsbuildinfo
+config.bat
